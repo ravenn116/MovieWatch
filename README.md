@@ -20,3 +20,32 @@ A web-based movie watchlist application that allows users to add,search, manage,
 - Read: Retrieve and display saved movies.
 - Update: Modify existing movie information.
 - Delete: Remove a selected movie from the database
+# How to Run Completed Application
+# Prerequisites
+Before running MovieWatch, make sure you have:
+- Python installed
+- A MySQL database hosted through Aiven
+- The project files downloaded from GitHub
+# 1. Download the Project
+- Download the ZIP file from GitHub.
+- Extract the ZIP file and open the project folder.
+# 2. Install Dependencies
+- Open a terminal in the project folder and install the required Python packages:
+pip install -r requirements.txt
+# 3. Configure the MySQL Database Connection
+The application connects to a MySQL database hosted through Aiven.
+Set the following environment variables using your own Aiven database credentials:
+- MYSQL_HOST – Database hostname
+- MYSQL_PORT – Database port
+- MYSQL_DATABASE – Database name
+- MYSQL_USER – Database username
+- MYSQL_PASSWORD – Database password
+The database must contain the movies table used by the application.
+# 4. Run the Flask Application
+Open a terminal in the project folder and run:
+python MovieWatch_with_separate_search_and_filter.py
+# 5. Open MovieWatch 
+Once the Flask application starts, open your web browser and visit:
+http://127.0.0.1:5000
+The MovieWatch homepage will display your movie watchlist and allow you to add, view, update, delete, search, and filter movies.
+
